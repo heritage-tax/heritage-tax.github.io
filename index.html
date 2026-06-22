@@ -503,12 +503,102 @@
   }
   .toast.show { opacity: 1; transform: translateY(0); }
 
+  /* YOUTUBE SECTION */
+  .yt-section {
+    padding: 80px 24px;
+    background: #0f1a2e;
+  }
+  .yt-section .section-header h2 { color: #fff; }
+  .yt-section .section-header p { color: rgba(255,255,255,0.65); }
+  .yt-section .section-tag {
+    background: rgba(184,151,58,0.2);
+    color: var(--gold);
+    border: 1px solid rgba(184,151,58,0.4);
+  }
+  .yt-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .yt-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+  .yt-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.4);
+  }
+  .yt-embed {
+    position: relative;
+    padding-top: 56.25%;
+    background: #000;
+  }
+  .yt-embed iframe {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    border: none;
+  }
+  .yt-info {
+    padding: 20px;
+  }
+  .yt-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--gold);
+    background: rgba(184,151,58,0.15);
+    border-radius: 4px;
+    padding: 3px 8px;
+    margin-bottom: 10px;
+  }
+  .yt-info h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 8px;
+    line-height: 1.4;
+  }
+  .yt-info p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.6;
+    margin: 0;
+  }
+  .yt-cta {
+    text-align: center;
+    margin-top: 44px;
+  }
+  .yt-cta a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #ff0000;
+    color: #fff;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .yt-cta a:hover { background: #cc0000; transform: translateY(-2px); }
+  .yt-cta a svg { flex-shrink: 0; }
+
   @media (max-width: 768px) {
     .nav-links { display: none; }
     .calc-grid { grid-template-columns: 1fr; }
     .footer-inner { grid-template-columns: 1fr 1fr; }
     .hero-stats { flex-direction: column; gap: 20px; }
     .consult-banner { flex-direction: column; }
+    .yt-grid { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -521,6 +611,7 @@
     <li><a href="#info">상속 정보</a></li>
     <li><a href="#calc">세금 계산기</a></li>
     <li><a href="#expert">전문가 연결</a></li>
+    <li><a href="#youtube">English Videos</a></li>
     <li><a href="#qna">Q&amp;A</a></li>
     <li><a href="#expert" class="nav-cta">무료 상담 신청</a></li>
   </ul>
@@ -692,6 +783,66 @@
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- ENGLISH YOUTUBE -->
+<section class="yt-section" id="youtube">
+  <div class="section-header">
+    <div class="section-tag">English Video Guides</div>
+    <h2>Learn Korean Inheritance Tax in English</h2>
+    <p>Expert-led video guides covering Korean inheritance laws, tax filing, and estate planning — explained clearly in English.</p>
+  </div>
+  <div class="yt-grid">
+
+    <div class="yt-card">
+      <div class="yt-embed">
+        <iframe src="https://www.youtube.com/embed/videoseries?list=PLrEnWoR732-BHrPp_Pm8_VleD68f9s14-"
+          title="Korean Inheritance Tax 101"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="yt-info">
+        <span class="yt-badge">Beginner</span>
+        <h4>Korean Inheritance Tax 101</h4>
+        <p>A complete beginner's guide to understanding Korean inheritance tax laws and filing requirements for residents and overseas Koreans.</p>
+      </div>
+    </div>
+
+    <div class="yt-card">
+      <div class="yt-embed">
+        <iframe src="https://www.youtube.com/embed/videoseries?list=PLrEnWoR732-BHrPp_Pm8_VleD68f9s14-"
+          title="Estate Planning for Expats in Korea"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="yt-info">
+        <span class="yt-badge">Expats</span>
+        <h4>Estate Planning for Expats in Korea</h4>
+        <p>Practical guidance on inheritance and estate planning for foreign nationals holding assets in Korea, with step-by-step walkthroughs.</p>
+      </div>
+    </div>
+
+    <div class="yt-card">
+      <div class="yt-embed">
+        <iframe src="https://www.youtube.com/embed/videoseries?list=PLrEnWoR732-BHrPp_Pm8_VleD68f9s14-"
+          title="How to Reduce Your Korean Inheritance Tax"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="yt-info">
+        <span class="yt-badge">Tax Strategy</span>
+        <h4>How to Reduce Your Korean Inheritance Tax</h4>
+        <p>Expert tips on legal deductions, exemptions, and strategies to minimise inheritance tax liability under Korean tax law.</p>
+      </div>
+    </div>
+
+  </div>
+  <div class="yt-cta">
+    <a href="https://www.youtube.com/@heritage-compass" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+      View All English Videos on YouTube
+    </a>
   </div>
 </section>
 
